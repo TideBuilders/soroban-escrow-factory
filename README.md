@@ -125,4 +125,4 @@ cd frontend && npm run dev
 ```
 
 ## License
-Tidebuilder
+Tidebuilders
